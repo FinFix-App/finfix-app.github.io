@@ -2,21 +2,21 @@
   "versionCode": 1000099,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-v1.0.0-arm64-v8a.apk",
-  "sha256": "4c111386c23fdc82c2a19fd5fca842cb036b1f1061e09937cb558b65fcc8e218",
+  "sha256": "0228444bed63bf3bcce5c037b251bd5a48a1f9aa86ba3934277b8e9d219a5ca5",
   "minSdk": 26,
   "releaseNotesUrl": "https://github.com/FinFix-App/FinFix/releases/tag/v1.0.0",
   "apks": {
     "arm64-v8a": {
       "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-v1.0.0-arm64-v8a.apk",
-      "sha256": "4c111386c23fdc82c2a19fd5fca842cb036b1f1061e09937cb558b65fcc8e218"
+      "sha256": "0228444bed63bf3bcce5c037b251bd5a48a1f9aa86ba3934277b8e9d219a5ca5"
     },
     "armeabi-v7a": {
       "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-v1.0.0-armeabi-v7a.apk",
-      "sha256": "a538671921d52893ea3e56677c7f4e6b0073d203ac85b041f6c2ff9841ec9d84"
+      "sha256": "eefe9156c1884d1987eb473ec2d127ac38efd487eb89663f588ad4193518c2b9"
     },
     "x86_64": {
       "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-v1.0.0-x86_64.apk",
-      "sha256": "3e8076f9f0e5b95b258a92d22752007944e8603205d618a361fa7ce236524441"
+      "sha256": "d650ae65f5980185613e96477a5dc78c38ece4ff2b76ca3263f322f646a15c3b"
     }
   },
   "aiBridge": {
@@ -27,6 +27,6 @@
     "protocolMax": 1,
     "sizeBytes": 375303,
     "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-AI-Bridge-v1.0.0.apk",
-    "sha256": "bdcf1e1655e2e9a07d683afb87444ce069829167efe1243d27a02fd650bc13f6"
+    "sha256": "979202918daa087672bad83ce01c0a56ed98d46e423afe0afcd4eb2749bbc662"
   }
 }
