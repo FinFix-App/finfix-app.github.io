@@ -1,32 +1,32 @@
 {
-  "versionCode": 1000099,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-v1.0.0-arm64-v8a.apk",
-  "sha256": "0228444bed63bf3bcce5c037b251bd5a48a1f9aa86ba3934277b8e9d219a5ca5",
+  "versionCode": 1000199,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.1/FinFix-v1.0.1-arm64-v8a.apk",
+  "sha256": "2121c1468e2d5bd543e412fabe1a0e0b8437c49552c7f072ab32286081e556a6",
   "minSdk": 26,
-  "releaseNotesUrl": "https://github.com/FinFix-App/FinFix/releases/tag/v1.0.0",
+  "releaseNotesUrl": "https://github.com/FinFix-App/FinFix/releases/tag/v1.0.1",
   "apks": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-v1.0.0-arm64-v8a.apk",
-      "sha256": "0228444bed63bf3bcce5c037b251bd5a48a1f9aa86ba3934277b8e9d219a5ca5"
+      "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.1/FinFix-v1.0.1-arm64-v8a.apk",
+      "sha256": "2121c1468e2d5bd543e412fabe1a0e0b8437c49552c7f072ab32286081e556a6"
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-v1.0.0-armeabi-v7a.apk",
-      "sha256": "eefe9156c1884d1987eb473ec2d127ac38efd487eb89663f588ad4193518c2b9"
+      "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.1/FinFix-v1.0.1-armeabi-v7a.apk",
+      "sha256": "72ce29d4db5f23e3eae69eed2302070b97370435e17daca6a9d93e984ce2d105"
     },
     "x86_64": {
-      "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-v1.0.0-x86_64.apk",
-      "sha256": "d650ae65f5980185613e96477a5dc78c38ece4ff2b76ca3263f322f646a15c3b"
+      "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.1/FinFix-v1.0.1-x86_64.apk",
+      "sha256": "112d67b090de58fd75c254e9c4ff18cf199ee7f384a0e6d51f1053381166cd70"
     }
   },
   "aiBridge": {
-    "versionCode": 1000099,
-    "versionName": "1.0.0",
+    "versionCode": 1000199,
+    "versionName": "1.0.1",
     "minSdk": 26,
     "protocolMin": 1,
     "protocolMax": 1,
-    "sizeBytes": 375303,
-    "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.0/FinFix-AI-Bridge-v1.0.0.apk",
-    "sha256": "979202918daa087672bad83ce01c0a56ed98d46e423afe0afcd4eb2749bbc662"
+    "sizeBytes": 377623,
+    "apkUrl": "https://github.com/FinFix-App/FinFix/releases/download/v1.0.1/FinFix-AI-Bridge-v1.0.1.apk",
+    "sha256": "14bd36c30bcea8d229b2a5042b46a47db63aebaa7eb9cf94990ecfffd5ace7aa"
   }
 }
